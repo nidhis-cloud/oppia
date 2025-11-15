@@ -30,6 +30,8 @@ The Oppia project is built by the community for the community. We welcome contri
 
 You can help with Oppia's development in many ways, including art, coding, design and documentation.
 
+For new contributors, we recommend starting with documentation or minor UI issues to become familiar with the workflow before attempting larger features.
+
 - **Developers**: please see [this wiki page](https://github.com/oppia/oppia/wiki/Contributing-code-to-Oppia#setting-things-up) for instructions on how to set things up and commit changes.
 - **All other contributors**: please see our [general contributor guidelines](https://github.com/oppia/oppia/wiki).
 
@@ -60,3 +62,7 @@ The Oppia code is released under the [Apache v2 license](https://github.com/oppi
 [facebook]: https://www.facebook.com/oppiaorg/
 [oppia-org-youtube]: https://www.youtube.com/channel/UC5c1G7BNDCfv1rczcBp9FPw
 [dev-youtube]: https://www.youtube.com/channel/UCsrAX-oeqm0-NIQzQrdiUkQ
+
+Note: If you're new to open source, start with small changes to understand the workflow.
+
+
